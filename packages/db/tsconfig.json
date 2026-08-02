@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist",
+    "tsBuildInfoFile": "dist/.tsbuildinfo"
+  },
+  // drizzle.config.ts is deliberately NOT included: it is tooling config read
+  // by drizzle-kit at runtime, not library source, and including it puts a file
+  // outside `rootDir` into the emitted program.
+  "include": ["src/**/*.ts"]
+}

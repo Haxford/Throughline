@@ -1,0 +1,30 @@
+{
+  "name": "throughline",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "app",
+    "content"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "db:migrate": "npm run migrate -w @throughline/db",
+    "db:migrate:dry": "npm run migrate:dry -w @throughline/db",
+    "db:generate": "npm run generate -w @throughline/db",
+    "db:studio": "npm run studio -w @throughline/db",
+    "verify:security": "npm run verify:security -w @throughline/content",
+    "rehearse:stage5": "npm run rehearse:stage5 -w @throughline/content",
+    "test": "npm run test -w @throughline/content",
+    "typecheck": "tsc -b --force packages/db content"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "dotenv": "^17.4.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

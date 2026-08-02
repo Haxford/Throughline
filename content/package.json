@@ -1,0 +1,19 @@
+{
+  "name": "@throughline/content",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --import tsx --test 'src/**/*.test.ts'",
+    "job": "tsx src/cli.ts",
+    "verify:security": "tsx src/jobs/verify-security.ts",
+    "rehearse:stage5": "tsx src/jobs/rehearse-second-course.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@throughline/db": "*",
+    "openai": "^6.42.0",
+    "postgres": "^3.4.9",
+    "zod": "^4.4.3"
+  }
+}

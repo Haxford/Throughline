@@ -1,0 +1,44 @@
+# Secrets — never commit. See docs/OPERATIONS.md §2
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Vercel
+.vercel/
+
+# Testing
+coverage/
+playwright-report/
+test-results/
+
+# Job artefacts — regenerable, not source of truth
+content/out/
+content/staging/
+.cache/
+*.log
+npm-debug.log*
+
+# Source material fetched from vendors — referenced, never redistributed.
+# The manifest (sources/*.json) IS committed; the bytes are not.
+# See docs/LEGAL.md §2
+content/sources/raw/
+
+# OS / editor
+.DS_Store
+.idea/
+*.swp
+.vscode/*
+!.vscode/extensions.json
