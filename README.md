@@ -2,7 +2,7 @@
 
 > The layer between your course and the exam.
 
-A paid AI tutor for IT certifications. Read [`docs/PRD.md`](docs/PRD.md) first.
+A AI tutor for IT certifications. Read [`docs/PRD.md`](docs/PRD.md) first.
 
 **Status: Stage 0** — schema, content pipeline, and Network+ N10-009 Domain 1. No UI.
 
